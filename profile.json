@@ -1,0 +1,15 @@
+{
+  "username": "deven367",
+  "featured_project": "unhoard",
+  "recent_limit": 4,
+  "exclude": ["deven367"],
+  "descriptions": {
+    "unhoard": "A calmer way to revisit saved bookmarks.",
+    "splitter": "Shared expenses and simpler settlements.",
+    "writes-like-you": "Language models that learn your writing style.",
+    "gpu-song": "GPU usage you can hear.",
+    "clean_plot": "Text cleaning, embeddings, and plots.",
+    "llama.cpp-conversation-viewer": "Browse exported llama.cpp conversations.",
+    "viz-interest": "Explore compound interest visually."
+  }
+}
