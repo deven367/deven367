@@ -2,7 +2,7 @@
 
 I like making things I can use, then sharing how they work.
 
-I'm a PhD student at Indiana University Bloomington, exploring machine learning, language, and systems. This is a small window into my open-source work.
+I'm a PhD student at Indiana University Bloomington, exploring machine learning, language, and systems. This is a living window into my open-source projects and notes.
 
 ## On the workbench
 
@@ -17,16 +17,46 @@ A daily reading deck for the bookmarks you meant to come back to. Includes weeke
 ## Recent movement
 
 <!-- recent_projects starts -->
-| Last push (UTC) | Project | What it's for |
-| :--- | :--- | :--- |
-| 03 Dec 2026 | [unhoard](https://github.com/deven367/unhoard) | A calmer way to revisit saved bookmarks. |
-| 02 Dec 2026 | [dotfiles](https://github.com/deven367/dotfiles) | dotfiles for my current setup |
-| 01 Dec 2026 | [splitter](https://github.com/deven367/splitter) | Shared expenses and simpler settlements. |
-| 23 Nov 2026 | [yt-video-annotator](https://github.com/deven367/yt-video-annotator) | annotate yt videos with whisper |
+| Project | What it's for | Updated |
+| :--- | :--- | ---: |
+| **[article-to-kindle](https://github.com/deven367/article-to-kindle)** · [`v0.1.0`](https://github.com/deven367/article-to-kindle/releases/tag/v0.1.0) | Convert live articles and archive.today snapshots into Kindle-ready EPUBs. | Dec 3, 2026 |
+| **[splitter](https://github.com/deven367/splitter)** · [demo](https://deven367.github.io/splitter/) | Shared expenses and simpler settlements. | Dec 1, 2026 |
+| **[yt-video-annotator](https://github.com/deven367/yt-video-annotator)** | Annotate YouTube videos with Whisper. | Nov 23, 2026 |
 <!-- recent_projects ends -->
+
+<table>
+<tr>
+<td valign="top" width="50%">
+<h3>Recent releases</h3>
+<!-- recent_releases starts -->
+<ul>
+<li><a href="https://github.com/deven367/unhoard/releases/tag/v0.2.0">unhoard <strong>v0.2.0</strong></a> — Dec 3, 2026</li>
+<li><a href="https://github.com/deven367/gpu-song/releases/tag/v0.1.0">gpu-song <strong>v0.1.0</strong></a> — Aug 15, 2026</li>
+<li><a href="https://github.com/deven367/article-to-kindle/releases/tag/v0.1.0">article-to-kindle <strong>v0.1.0</strong></a> — Aug 15, 2026</li>
+<li><a href="https://github.com/deven367/github-streak/releases/tag/v0.1.1">github-streak <strong>v0.1.1</strong></a> — Feb 2, 2026</li>
+<li><a href="https://github.com/deven367/talk-to-a-file/releases/tag/v0.0.2">talk-to-a-file <strong>v0.0.2</strong></a> — Oct 9, 2025</li>
+</ul>
+<!-- recent_releases ends -->
+</td>
+<td valign="top" width="50%">
+<h3>Blog &amp; TILs</h3>
+<!-- recent_writing starts -->
+<ul>
+<li><a href="https://deven367.github.io/posts/autograder.html">Autograder</a> <code>blog</code> — Oct 1, 2025</li>
+<li><a href="https://deven367.github.io/TIL/sqlite-locked-db.html">Locked SQLite DB</a> <code>til</code> — Nov 1, 2024</li>
+<li><a href="https://deven367.github.io/TIL/viewing-images-in-terminal.html">Viewing images in the terminal</a> <code>til</code> — Oct 24, 2024</li>
+<li><a href="https://deven367.github.io/posts/experience-with-distributed-training/">Experience with Distributed Training</a> <code>blog</code> — Apr 10, 2024</li>
+<li><a href="https://deven367.github.io/TIL/nohup.html">nohup and &amp;</a> <code>til</code> — Mar 20, 2024</li>
+</ul>
+<!-- recent_writing ends -->
+</td>
+</tr>
+</table>
 
 ## Elsewhere on the bench
 
+- **[writes-like-you](https://github.com/deven367/writes-like-you)** — Fine-tune a language model to mimic your writing style.
+- **[gpu-song](https://github.com/deven367/gpu-song)** — GPU usage you can hear.
 - **[clean_plot](https://github.com/deven367/clean_plot)** — Text cleaning, embeddings, and plots.
 - **[llama.cpp-conversation-viewer](https://github.com/deven367/llama.cpp-conversation-viewer)** — A Streamlit viewer for exported conversations.
 - **[viz-interest](https://github.com/deven367/viz-interest)** — A visual way to explore compound interest.
@@ -39,13 +69,13 @@ A daily reading deck for the bookmarks you meant to come back to. Includes weeke
 <details>
 <summary>A little more about me</summary>
 <p>I began my PhD at Indiana University Bloomington in Fall 2023. Before that, I completed my Master's at the University of Cincinnati, researching semantic dynamics and how sentence encoders capture meaning from text. You can read my <a href="https://etd.ohiolink.edu/acprod/odb_etd/etd/r/1501/10?clear=10&p10_accession_num=ucin1637311155942699">thesis here</a>.</p>
-<p>After my Master's, I worked as a Full Stack Machine Learning Engineer at <a href="https://gqc.com/">GQC</a>. Beyond code, I'm interested in philosophy, psychology, physics, reading, and cooking.</p>
+<p>Previously at <a href="https://www.nixtla.io/">Nixtla</a> and as a Full Stack Machine Learning Engineer at <a href="https://gqc.com/">GQC</a>. Beyond code, I'm interested in philosophy, psychology, physics, reading, and cooking.</p>
 </details>
 
 ---
 
-[All projects](https://github.com/deven367?tab=repositories) · [Research](https://github.com/deven367/thesis)
+[Website](https://deven367.github.io/) · [Blog](https://deven367.github.io/blog.html) · [TIL](https://deven367.github.io/til.html) · [All projects](https://github.com/deven367?tab=repositories) · [Research](https://github.com/deven367/thesis)
 
 <!-- updated_at starts -->
-<sub>Updated 03 Dec 2026 · Recent movement shows the latest pushes to public projects. Dates in UTC.</sub>
+<sub>Updated Dec 3, 2026 · Auto-refreshed from GitHub and deven367.github.io. Dates in UTC.</sub>
 <!-- updated_at ends -->
