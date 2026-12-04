@@ -19,9 +19,9 @@ A daily reading deck for the bookmarks you meant to come back to. Includes weeke
 <!-- recent_projects starts -->
 | Project | What it's for | Updated |
 | :--- | :--- | ---: |
+| **[borderless](https://github.com/deven367/borderless)** · [demo](https://pypi.org/project/borderless/) · <a href="https://github.com/deven367/borderless/releases/tag/v0.1.2"><code>v0.1.2</code></a> | CLI that scores profile evidence across US (EB-1A, EB-1B, EB2-NIW, O-1A) and 15 international talent/skilled-migration visa pathways | Dec 4, 2026 |
 | **[article-to-kindle](https://github.com/deven367/article-to-kindle)** · <a href="https://github.com/deven367/article-to-kindle/releases/tag/v0.1.0"><code>v0.1.0</code></a> | Convert live articles and archive.today snapshots into Kindle-ready EPUBs. | Dec 3, 2026 |
 | **[splitter](https://github.com/deven367/splitter)** · [demo](https://deven367.github.io/splitter/) | Shared expenses and simpler settlements. | Dec 1, 2026 |
-| **[yt-video-annotator](https://github.com/deven367/yt-video-annotator)** | Annotate YouTube videos with Whisper. | Nov 23, 2026 |
 <!-- recent_projects ends -->
 
 <table>
@@ -30,11 +30,11 @@ A daily reading deck for the bookmarks you meant to come back to. Includes weeke
 <h3>Recent releases</h3>
 <!-- recent_releases starts -->
 <ul>
+<li><a href="https://github.com/deven367/borderless/releases/tag/v0.1.2">borderless <strong>v0.1.2</strong></a> — Dec 4, 2026</li>
 <li><a href="https://github.com/deven367/unhoard/releases/tag/v0.2.0">unhoard <strong>v0.2.0</strong></a> — Dec 3, 2026</li>
 <li><a href="https://github.com/deven367/gpu-song/releases/tag/v0.1.0">gpu-song <strong>v0.1.0</strong></a> — Aug 15, 2026</li>
 <li><a href="https://github.com/deven367/article-to-kindle/releases/tag/v0.1.0">article-to-kindle <strong>v0.1.0</strong></a> — Aug 15, 2026</li>
 <li><a href="https://github.com/deven367/github-streak/releases/tag/v0.1.1">github-streak <strong>v0.1.1</strong></a> — Feb 2, 2026</li>
-<li><a href="https://github.com/deven367/talk-to-a-file/releases/tag/v0.0.2">talk-to-a-file <strong>v0.0.2</strong></a> — Oct 9, 2025</li>
 </ul>
 <!-- recent_releases ends -->
 </td>
