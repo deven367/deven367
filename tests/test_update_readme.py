@@ -164,7 +164,7 @@ class UpdateReadmeTests(unittest.TestCase):
         self.assertNotIn("dotfiles", recent_block)
         self.assertNotIn("learning-rust", recent_block)
         self.assertNotIn("older-extra", recent_block)
-        self.assertIn("[`v0.1.0`](https://github.com/deven367/article-to-kindle/releases/tag/v0.1.0)", recent_block)
+        self.assertIn('<a href="https://github.com/deven367/article-to-kindle/releases/tag/v0.1.0"><code>v0.1.0</code></a>', recent_block)
         self.assertIn("[demo](https://deven367.github.io/splitter/)", recent_block)
         self.assertIn("JavaScript project.", recent_block)
         self.assertIn("| Dec 3, 2026 |", recent_block)
@@ -309,6 +309,45 @@ class UpdateReadmeTests(unittest.TestCase):
                     with self.assertRaises(RuntimeError):
                         updater.main()
                 self.assertEqual(readme.read_text(), TEMPLATE)
+
+    def test_malformed_urls_special_tags_and_feed_dedup(self):
+        self.assertIsNone(updater.safe_url("https://[x/"))
+        self.assertIsNone(updater.safe_url("https://x.com)evil"))
+        self.assertIsNone(updater.safe_url("https://user:pass@example.com/"))
+        self.assertEqual(updater.safe_url("https://example.com:8443/a path"), "https://example.com:8443/a%20path")
+
+        projects = [
+            repo("unhoard"),
+            repo(
+                "splitter",
+                homepageUrl="https://[x/",
+                latestRelease=release("rel_1|a&b[c]"),
+            ),
+        ]
+        result = updater.build_readme(TEMPLATE, CONFIG, projects, [], NOW)
+        row = next(line for line in result.splitlines() if "[splitter]" in line)
+        self.assertEqual(row.count("|"), 4)
+        self.assertNotIn("demo", row)
+        self.assertIn("<code>rel_1&#124;a&amp;b[c]</code>", row)
+        self.assertNotIn("&#95;", row)
+
+        dup_rss = """<?xml version="1.0" encoding="UTF-8"?>
+        <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/"><channel>
+          <item>
+            <title>Shared Post</title>
+            <link>https://deven367.github.io/posts/shared.html</link>
+            <dc:date>2025-10-01T00:00:00Z</dc:date>
+          </item>
+          <item>
+            <title>Malformed URL</title>
+            <link>https://[x/</link>
+            <pubDate>Wed, 01 Oct 2025 00:00:00 GMT</pubDate>
+          </item>
+        </channel></rss>"""
+        with patch.object(updater, "fetch_text", side_effect=[dup_rss, dup_rss]):
+            entries = updater.recent_writing(CONFIG)
+        self.assertEqual(len(entries), 1)
+        self.assertEqual(entries[0]["title"], "Shared Post")
 
 
 if __name__ == "__main__":

@@ -243,13 +243,27 @@ def safe_url(value):
     raw = value.strip()
     if not raw or any(ord(ch) < 32 for ch in raw):
         return None
-    parsed = urlsplit(raw)
-    if parsed.scheme not in ("http", "https") or not parsed.netloc:
+    try:
+        parsed = urlsplit(raw)
+        port = parsed.port
+    except ValueError:
         return None
+    host = parsed.hostname
+    if (
+        parsed.scheme not in ("http", "https")
+        or not host
+        or parsed.username is not None
+        or parsed.password is not None
+        or not all(ch.isalnum() or ch in ".-:" for ch in host)
+    ):
+        return None
+    netloc = f"[{host}]" if ":" in host else host
+    if port is not None:
+        netloc = f"{netloc}:{port}"
     path = quote(parsed.path, safe="/:@!$&'*+,;=-._~%")
     query = quote(parsed.query, safe="=&/:@!$'*,;+-._~%?")
     fragment = quote(parsed.fragment, safe="/:@!$&'*+,;=-._~%")
-    return urlunsplit((parsed.scheme, parsed.netloc, path, query, fragment))
+    return urlunsplit((parsed.scheme, netloc, path, query, fragment))
 
 
 def md_text(value):
@@ -343,7 +357,9 @@ def build_readme(readme, config, projects, writing, now):
         rel = valid_release(repo)
         if rel:
             tag = quote(rel["tagName"], safe="")
-            project_cell += f" · [`{md_text(rel['tagName'])}`]({repo_url}/releases/tag/{tag})"
+            tag_label = html_text(rel["tagName"]).replace("|", "&#124;")
+            release_url = f"{repo_url}/releases/tag/{tag}"
+            project_cell += f' · <a href="{html_attr(release_url)}"><code>{tag_label}</code></a>'
 
         description = descriptions.get(name) or repo.get("description")
         if not description:

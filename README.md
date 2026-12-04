@@ -19,7 +19,7 @@ A daily reading deck for the bookmarks you meant to come back to. Includes weeke
 <!-- recent_projects starts -->
 | Project | What it's for | Updated |
 | :--- | :--- | ---: |
-| **[article-to-kindle](https://github.com/deven367/article-to-kindle)** · [`v0.1.0`](https://github.com/deven367/article-to-kindle/releases/tag/v0.1.0) | Convert live articles and archive.today snapshots into Kindle-ready EPUBs. | Dec 3, 2026 |
+| **[article-to-kindle](https://github.com/deven367/article-to-kindle)** · <a href="https://github.com/deven367/article-to-kindle/releases/tag/v0.1.0"><code>v0.1.0</code></a> | Convert live articles and archive.today snapshots into Kindle-ready EPUBs. | Dec 3, 2026 |
 | **[splitter](https://github.com/deven367/splitter)** · [demo](https://deven367.github.io/splitter/) | Shared expenses and simpler settlements. | Dec 1, 2026 |
 | **[yt-video-annotator](https://github.com/deven367/yt-video-annotator)** | Annotate YouTube videos with Whisper. | Nov 23, 2026 |
 <!-- recent_projects ends -->
@@ -77,5 +77,5 @@ A daily reading deck for the bookmarks you meant to come back to. Includes weeke
 [Website](https://deven367.github.io/) · [Blog](https://deven367.github.io/blog.html) · [TIL](https://deven367.github.io/til.html) · [All projects](https://github.com/deven367?tab=repositories) · [Research](https://github.com/deven367/thesis)
 
 <!-- updated_at starts -->
-<sub>Updated Dec 3, 2026 · Auto-refreshed from GitHub and deven367.github.io. Dates in UTC.</sub>
+<sub>Updated Dec 4, 2026 · Auto-refreshed from GitHub and deven367.github.io. Dates in UTC.</sub>
 <!-- updated_at ends -->
