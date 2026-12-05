@@ -19,7 +19,7 @@ A daily reading deck for the bookmarks you meant to come back to. Includes weeke
 <!-- recent_projects starts -->
 | Project | What it's for | Updated |
 | :--- | :--- | ---: |
-| **[borderless](https://github.com/deven367/borderless)** · [demo](https://pypi.org/project/borderless/) · <a href="https://github.com/deven367/borderless/releases/tag/v0.1.2"><code>v0.1.2</code></a> | CLI that scores profile evidence across US (EB-1A, EB-1B, EB2-NIW, O-1A) and 15 international talent/skilled-migration visa pathways | Dec 4, 2026 |
+| **[borderless](https://github.com/deven367/borderless)** · [demo](http://stilltrying.io/borderless/) · <a href="https://github.com/deven367/borderless/releases/tag/v0.3.0"><code>v0.3.0</code></a> | CLI that scores profile evidence across US (EB-1A, EB-1B, EB2-NIW, O-1A) and 15 international talent/skilled-migration visa pathways | Dec 4, 2026 |
 | **[article-to-kindle](https://github.com/deven367/article-to-kindle)** · <a href="https://github.com/deven367/article-to-kindle/releases/tag/v0.1.0"><code>v0.1.0</code></a> | Convert live articles and archive.today snapshots into Kindle-ready EPUBs. | Dec 3, 2026 |
 | **[splitter](https://github.com/deven367/splitter)** · [demo](https://deven367.github.io/splitter/) | Shared expenses and simpler settlements. | Dec 1, 2026 |
 <!-- recent_projects ends -->
@@ -30,7 +30,7 @@ A daily reading deck for the bookmarks you meant to come back to. Includes weeke
 <h3>Recent releases</h3>
 <!-- recent_releases starts -->
 <ul>
-<li><a href="https://github.com/deven367/borderless/releases/tag/v0.1.2">borderless <strong>v0.1.2</strong></a> — Dec 4, 2026</li>
+<li><a href="https://github.com/deven367/borderless/releases/tag/v0.3.0">borderless <strong>v0.3.0</strong></a> — Dec 4, 2026</li>
 <li><a href="https://github.com/deven367/unhoard/releases/tag/v0.2.0">unhoard <strong>v0.2.0</strong></a> — Dec 3, 2026</li>
 <li><a href="https://github.com/deven367/gpu-song/releases/tag/v0.1.0">gpu-song <strong>v0.1.0</strong></a> — Aug 15, 2026</li>
 <li><a href="https://github.com/deven367/article-to-kindle/releases/tag/v0.1.0">article-to-kindle <strong>v0.1.0</strong></a> — Aug 15, 2026</li>
@@ -77,5 +77,5 @@ A daily reading deck for the bookmarks you meant to come back to. Includes weeke
 [Website](https://deven367.github.io/) · [Blog](https://deven367.github.io/blog.html) · [TIL](https://deven367.github.io/til.html) · [All projects](https://github.com/deven367?tab=repositories) · [Research](https://github.com/deven367/thesis)
 
 <!-- updated_at starts -->
-<sub>Updated Dec 4, 2026 · Auto-refreshed from GitHub and deven367.github.io. Dates in UTC.</sub>
+<sub>Updated Dec 5, 2026 · Auto-refreshed from GitHub and deven367.github.io. Dates in UTC.</sub>
 <!-- updated_at ends -->
