@@ -19,7 +19,7 @@ A daily reading deck for the bookmarks you meant to come back to. Includes weeke
 <!-- recent_projects starts -->
 | Project | What it's for | Updated |
 | :--- | :--- | ---: |
-| **[watt-a-beat](https://github.com/deven367/watt-a-beat)** · [demo](http://stilltrying.io/watt-a-beat/) · <a href="https://github.com/deven367/watt-a-beat/releases/tag/v0.2.0"><code>v0.2.0</code></a> | hums a tune based on the current gpu-usage | Dec 10, 2026 |
+| **[watt-a-beat](https://github.com/deven367/watt-a-beat)** · [demo](http://stilltrying.io/watt-a-beat/) · <a href="https://github.com/deven367/watt-a-beat/releases/tag/v0.5.0"><code>v0.5.0</code></a> | hums a tune based on the current gpu-usage | Dec 11, 2026 |
 | **[yt-video-annotator](https://github.com/deven367/yt-video-annotator)** | Annotate YouTube videos with Whisper. | Dec 7, 2026 |
 | **[borderless](https://github.com/deven367/borderless)** · [demo](http://stilltrying.io/borderless/) · <a href="https://github.com/deven367/borderless/releases/tag/v0.3.0"><code>v0.3.0</code></a> | CLI that scores profile evidence across US (EB-1A, EB-1B, EB2-NIW, O-1A) and 15 international talent/skilled-migration visa pathways | Dec 5, 2026 |
 <!-- recent_projects ends -->
@@ -30,7 +30,7 @@ A daily reading deck for the bookmarks you meant to come back to. Includes weeke
 <h3>Recent releases</h3>
 <!-- recent_releases starts -->
 <ul>
-<li><a href="https://github.com/deven367/watt-a-beat/releases/tag/v0.2.0">watt-a-beat <strong>v0.2.0</strong></a> — Dec 10, 2026</li>
+<li><a href="https://github.com/deven367/watt-a-beat/releases/tag/v0.5.0">watt-a-beat <strong>v0.5.0</strong></a> — Dec 11, 2026</li>
 <li><a href="https://github.com/deven367/unhoard/releases/tag/v0.2.2">unhoard <strong>v0.2.2</strong></a> — Dec 9, 2026</li>
 <li><a href="https://github.com/deven367/borderless/releases/tag/v0.3.0">borderless <strong>v0.3.0</strong></a> — Dec 4, 2026</li>
 <li><a href="https://github.com/deven367/article-to-kindle/releases/tag/v0.1.0">article-to-kindle <strong>v0.1.0</strong></a> — Aug 15, 2026</li>
@@ -77,5 +77,5 @@ A daily reading deck for the bookmarks you meant to come back to. Includes weeke
 [Website](https://deven367.github.io/) · [Blog](https://deven367.github.io/blog.html) · [TIL](https://deven367.github.io/til.html) · [All projects](https://github.com/deven367?tab=repositories) · [Research](https://github.com/deven367/thesis)
 
 <!-- updated_at starts -->
-<sub>Updated Dec 10, 2026 · Auto-refreshed from GitHub and deven367.github.io. Dates in UTC.</sub>
+<sub>Updated Dec 11, 2026 · Auto-refreshed from GitHub and deven367.github.io. Dates in UTC.</sub>
 <!-- updated_at ends -->
