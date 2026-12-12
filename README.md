@@ -19,9 +19,9 @@ A daily reading deck for the bookmarks you meant to come back to. Includes weeke
 <!-- recent_projects starts -->
 | Project | What it's for | Updated |
 | :--- | :--- | ---: |
+| **[github-streak](https://github.com/deven367/github-streak)** · <a href="https://github.com/deven367/github-streak/releases/tag/v0.1.1"><code>v0.1.1</code></a> | Python project. | Dec 12, 2026 |
 | **[watt-a-beat](https://github.com/deven367/watt-a-beat)** · [demo](http://stilltrying.io/watt-a-beat/) · <a href="https://github.com/deven367/watt-a-beat/releases/tag/v0.5.0"><code>v0.5.0</code></a> | hums a tune based on the current gpu-usage | Dec 11, 2026 |
 | **[yt-video-annotator](https://github.com/deven367/yt-video-annotator)** | Annotate YouTube videos with Whisper. | Dec 7, 2026 |
-| **[borderless](https://github.com/deven367/borderless)** · [demo](http://stilltrying.io/borderless/) · <a href="https://github.com/deven367/borderless/releases/tag/v0.3.0"><code>v0.3.0</code></a> | CLI that scores profile evidence across US (EB-1A, EB-1B, EB2-NIW, O-1A) and 15 international talent/skilled-migration visa pathways | Dec 5, 2026 |
 <!-- recent_projects ends -->
 
 <table>
@@ -77,5 +77,5 @@ A daily reading deck for the bookmarks you meant to come back to. Includes weeke
 [Website](https://deven367.github.io/) · [Blog](https://deven367.github.io/blog.html) · [TIL](https://deven367.github.io/til.html) · [All projects](https://github.com/deven367?tab=repositories) · [Research](https://github.com/deven367/thesis)
 
 <!-- updated_at starts -->
-<sub>Updated Dec 11, 2026 · Auto-refreshed from GitHub and deven367.github.io. Dates in UTC.</sub>
+<sub>Updated Dec 12, 2026 · Auto-refreshed from GitHub and deven367.github.io. Dates in UTC.</sub>
 <!-- updated_at ends -->
