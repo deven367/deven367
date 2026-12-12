@@ -19,9 +19,9 @@ A daily reading deck for the bookmarks you meant to come back to. Includes weeke
 <!-- recent_projects starts -->
 | Project | What it's for | Updated |
 | :--- | :--- | ---: |
-| **[github-streak](https://github.com/deven367/github-streak)** · <a href="https://github.com/deven367/github-streak/releases/tag/v0.1.1"><code>v0.1.1</code></a> | Python project. | Dec 12, 2026 |
-| **[watt-a-beat](https://github.com/deven367/watt-a-beat)** · [demo](http://stilltrying.io/watt-a-beat/) · <a href="https://github.com/deven367/watt-a-beat/releases/tag/v0.5.0"><code>v0.5.0</code></a> | hums a tune based on the current gpu-usage | Dec 11, 2026 |
-| **[yt-video-annotator](https://github.com/deven367/yt-video-annotator)** | Annotate YouTube videos with Whisper. | Dec 7, 2026 |
+| **[github-streak](https://github.com/deven367/github-streak)** · [demo](https://stilltrying.io/github-streak/) · <a href="https://github.com/deven367/github-streak/releases/tag/v0.2.0"><code>v0.2.0</code></a> | Python project. | Dec 12, 2026 |
+| **[watt-a-beat](https://github.com/deven367/watt-a-beat)** · [demo](http://stilltrying.io/watt-a-beat/) · <a href="https://github.com/deven367/watt-a-beat/releases/tag/v0.5.1"><code>v0.5.1</code></a> | hums a tune based on the current gpu-usage | Dec 12, 2026 |
+| **[borderless](https://github.com/deven367/borderless)** · [demo](http://stilltrying.io/borderless/) · <a href="https://github.com/deven367/borderless/releases/tag/v0.3.0"><code>v0.3.0</code></a> | CLI that scores profile evidence across US (EB-1A, EB-1B, EB2-NIW, O-1A) and 15 international talent/skilled-migration visa pathways | Dec 12, 2026 |
 <!-- recent_projects ends -->
 
 <table>
@@ -30,11 +30,11 @@ A daily reading deck for the bookmarks you meant to come back to. Includes weeke
 <h3>Recent releases</h3>
 <!-- recent_releases starts -->
 <ul>
-<li><a href="https://github.com/deven367/watt-a-beat/releases/tag/v0.5.0">watt-a-beat <strong>v0.5.0</strong></a> — Dec 11, 2026</li>
+<li><a href="https://github.com/deven367/watt-a-beat/releases/tag/v0.5.1">watt-a-beat <strong>v0.5.1</strong></a> — Dec 12, 2026</li>
+<li><a href="https://github.com/deven367/github-streak/releases/tag/v0.2.0">github-streak <strong>v0.2.0</strong></a> — Dec 12, 2026</li>
 <li><a href="https://github.com/deven367/unhoard/releases/tag/v0.2.2">unhoard <strong>v0.2.2</strong></a> — Dec 9, 2026</li>
 <li><a href="https://github.com/deven367/borderless/releases/tag/v0.3.0">borderless <strong>v0.3.0</strong></a> — Dec 4, 2026</li>
 <li><a href="https://github.com/deven367/article-to-kindle/releases/tag/v0.1.0">article-to-kindle <strong>v0.1.0</strong></a> — Aug 15, 2026</li>
-<li><a href="https://github.com/deven367/github-streak/releases/tag/v0.1.1">github-streak <strong>v0.1.1</strong></a> — Feb 2, 2026</li>
 </ul>
 <!-- recent_releases ends -->
 </td>
