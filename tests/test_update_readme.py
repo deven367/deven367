@@ -36,22 +36,20 @@ old link
 old projects
 <!-- recent_projects ends -->
 
-<table>
-<tr>
-<td>
-<h3>Recent releases</h3>
+<details>
+<summary>Recent releases</summary>
+
 <!-- recent_releases starts -->
 old releases
 <!-- recent_releases ends -->
-</td>
-<td>
-<h3>Blog &amp; TILs</h3>
+
+</details>
+
+## Writing
+
 <!-- recent_writing starts -->
 old writing
 <!-- recent_writing ends -->
-</td>
-</tr>
-</table>
 
 Keep this paragraph and [link](https://example.com) untouched.
 
@@ -154,20 +152,24 @@ class UpdateReadmeTests(unittest.TestCase):
 
         # Featured link has latest release
         self.assertIn(
-            "[Explore the project →](https://github.com/deven367/unhoard) · "
-            "[Latest release: v0.2.0](https://github.com/deven367/unhoard/releases/tag/v0.2.0)",
+            "> **[unhoard](https://github.com/deven367/unhoard)** · "
+            "[Latest release v0.2.0](https://github.com/deven367/unhoard/releases/tag/v0.2.0)",
             result,
         )
-        # Recent movement excludes unhoard, dotfiles, learning-rust, and respects recent_limit=3
+        # Recently updated excludes unhoard, dotfiles, learning-rust, and respects recent_limit=3
         recent_block = result.split("<!-- recent_projects starts -->")[1].split("<!-- recent_projects ends -->")[0]
         self.assertNotIn("unhoard", recent_block)
         self.assertNotIn("dotfiles", recent_block)
         self.assertNotIn("learning-rust", recent_block)
         self.assertNotIn("older-extra", recent_block)
-        self.assertIn('<a href="https://github.com/deven367/article-to-kindle/releases/tag/v0.1.0"><code>v0.1.0</code></a>', recent_block)
-        self.assertIn("[demo](https://deven367.github.io/splitter/)", recent_block)
+        self.assertIn(
+            "- **[article-to-kindle](https://github.com/deven367/article-to-kindle)** — Convert articles to EPUB.<br>\n"
+            "  <sub>[v0.1.0](https://github.com/deven367/article-to-kindle/releases/tag/v0.1.0) · Updated Dec 3, 2026</sub>",
+            recent_block,
+        )
+        self.assertIn("[Demo](https://deven367.github.io/splitter/)", recent_block)
         self.assertIn("JavaScript project.", recent_block)
-        self.assertIn("| Dec 3, 2026 |", recent_block)
+        self.assertIn("<sub>Updated Nov 23, 2026</sub>", recent_block)
 
         # Recent releases includes featured project unhoard AND article-to-kindle in release date order
         releases_block = result.split("<!-- recent_releases starts -->")[1].split("<!-- recent_releases ends -->")[0]
@@ -177,12 +179,22 @@ class UpdateReadmeTests(unittest.TestCase):
         # Handwritten content preserved
         self.assertIn("Keep this paragraph and [link](https://example.com) untouched.", result)
 
+    def test_featured_description_uses_config_and_falls_back_to_repository(self):
+        config = copy.deepcopy(CONFIG)
+        config["descriptions"]["unhoard"] = "A daily reading deck."
+        result = updater.build_readme(TEMPLATE, config, [repo()], [], NOW)
+        self.assertIn("> **[unhoard](https://github.com/deven367/unhoard)**\n>\n> A daily reading deck.", result)
+        self.assertIn("No recent public projects to show.", result)
+        result = updater.build_readme(result, CONFIG, [repo(description="Read <later>")], [], NOW)
+        self.assertIn("> Read &lt;later&gt;", result)
+        self.assertNotIn("A daily reading deck.", result)
+
     def test_featured_in_exclude_still_validates_cleanly(self):
         config = copy.deepcopy(CONFIG)
         config["exclude"].append("unhoard")
         projects = [repo("unhoard", latestRelease=release("v0.2.0")), repo("splitter")]
         result = updater.build_readme(TEMPLATE, config, projects, [], NOW)
-        self.assertIn("Latest release: v0.2.0", result)
+        self.assertIn("Latest release v0.2.0", result)
 
     def test_draft_and_prerelease_are_ignored(self):
         projects = [
@@ -190,7 +202,7 @@ class UpdateReadmeTests(unittest.TestCase):
             repo("splitter", latestRelease=release("v0.1.0", draft=True)),
         ]
         result = updater.build_readme(TEMPLATE, CONFIG, projects, [], NOW)
-        self.assertNotIn("Latest release:", result)
+        self.assertNotIn("Latest release", result)
         self.assertIn("<p>No recent releases yet.</p>", result)
 
     def test_same_data_does_not_change_footer_or_create_daily_noise(self):
@@ -237,12 +249,12 @@ class UpdateReadmeTests(unittest.TestCase):
         self.assertEqual([e["title"] for e in entries], ["Autograder", "Locked SQLite DB", "nohup and &"])
         self.assertEqual([e["label"] for e in entries], ["blog", "til", "til"])
 
-    def test_untrusted_metadata_cannot_break_table_or_inject_html(self):
+    def test_untrusted_metadata_cannot_inject_list_items_or_html(self):
         projects = [
             repo("unhoard", latestRelease=release("release/1[beta]")),
             repo(
                 "splitter",
-                description="<img src=x> | [click](evil)\n**bold** & `code`",
+                description="<img src=x> | [click](evil)\n- **bold** & `code`",
                 homepageUrl="javascript:alert(1)",
             ),
         ]
@@ -254,10 +266,10 @@ class UpdateReadmeTests(unittest.TestCase):
         ]
         result = updater.build_readme(TEMPLATE, CONFIG, projects, writing, NOW)
         row = next(line for line in result.splitlines() if "[splitter]" in line)
-        self.assertEqual(row.count("|"), 4)
+        self.assertIn("- &#42;&#42;bold&#42;&#42;", row)
         self.assertNotIn("<img", row)
         self.assertNotIn("[click]", row)
-        self.assertNotIn("javascript:", row)
+        self.assertNotIn("javascript:", result)
         self.assertIn("&#124;", row)
         self.assertIn("/releases/tag/release%2F1%5Bbeta%5D", result)
         self.assertNotIn("<script>", result)
@@ -325,11 +337,11 @@ class UpdateReadmeTests(unittest.TestCase):
             ),
         ]
         result = updater.build_readme(TEMPLATE, CONFIG, projects, [], NOW)
-        row = next(line for line in result.splitlines() if "[splitter]" in line)
-        self.assertEqual(row.count("|"), 4)
-        self.assertNotIn("demo", row)
-        self.assertIn("<code>rel_1&#124;a&amp;b[c]</code>", row)
-        self.assertNotIn("&#95;", row)
+        self.assertNotIn("[Demo]", result)
+        self.assertIn(
+            "[rel&#95;1&#124;a&amp;b&#91;c&#93;](https://github.com/deven367/splitter/releases/tag/rel_1%7Ca%26b%5Bc%5D)",
+            result,
+        )
 
         dup_rss = """<?xml version="1.0" encoding="UTF-8"?>
         <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/"><channel>

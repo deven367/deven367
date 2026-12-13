@@ -267,7 +267,7 @@ def safe_url(value):
 
 
 def md_text(value):
-    """Keep API-supplied text literal inside Markdown links and table cells."""
+    """Keep API-supplied text literal inside Markdown links and descriptions."""
     value = " ".join(value.split())
     return html.escape(value, quote=False).translate(str.maketrans({
         "|": "&#124;", "[": "&#91;", "]": "&#93;", "*": "&#42;",
@@ -328,45 +328,51 @@ def build_readme(readme, config, projects, writing, now):
     if featured_repo is None:
         raise ValueError("The featured project must be an eligible public repository")
 
-    # 1. Featured project link + latest release
+    # 1. Featured project
+    descriptions = config.get("descriptions", {})
     featured_url = f"https://github.com/{quote(username, safe='')}/{quote(featured_name, safe='')}"
-    featured_link = f"[Explore the project →]({featured_url})"
+    featured = f"> **[{md_text(featured_name)}]({featured_url})**"
     featured_rel = valid_release(featured_repo)
     if featured_rel:
         tag = quote(featured_rel["tagName"], safe="")
-        featured_link += (
-            f" · [Latest release: {md_text(featured_rel['tagName'])}]"
+        featured += (
+            f" · [Latest release {md_text(featured_rel['tagName'])}]"
             f"({featured_url}/releases/tag/{tag})"
         )
+    description = descriptions.get(featured_name) or featured_repo.get("description")
+    if description:
+        featured += f"\n>\n> {md_text(description)}"
 
-    # 2. Recent movement (excluding featured repo and configured exclusions)
-    descriptions = config.get("descriptions", {})
+    # 2. Recently updated projects
     recent_repos = [
         repo for repo in projects
         if repo["name"] != featured_name and not is_excluded(repo["name"], config)
     ][: config["recent_limit"]]
 
-    rows = ["| Project | What it's for | Updated |", "| :--- | :--- | ---: |"]
+    project_lines = []
     for repo in recent_repos:
         name = repo["name"]
         repo_url = f"https://github.com/{quote(username, safe='')}/{quote(name, safe='')}"
-        project_cell = f"**[{md_text(name)}]({repo_url})**"
+        metadata = []
         homepage = safe_url(repo.get("homepageUrl"))
         if homepage and homepage.rstrip("/").casefold() != repo_url.rstrip("/").casefold():
-            project_cell += f" · [demo]({homepage})"
+            metadata.append(f"[Demo]({homepage})")
         rel = valid_release(repo)
         if rel:
             tag = quote(rel["tagName"], safe="")
-            tag_label = html_text(rel["tagName"]).replace("|", "&#124;")
             release_url = f"{repo_url}/releases/tag/{tag}"
-            project_cell += f' · <a href="{html_attr(release_url)}"><code>{tag_label}</code></a>'
+            metadata.append(f"[{md_text(rel['tagName'])}]({release_url})")
+        metadata.append(f"Updated {format_date(repo['pushedAt'])}")
 
         description = descriptions.get(name) or repo.get("description")
         if not description:
             lang = (repo.get("primaryLanguage") or {}).get("name")
             description = f"{lang} project." if lang else "Project on GitHub."
-        rows.append(f"| {project_cell} | {md_text(description)} | {format_date(repo['pushedAt'])} |")
-    recent_table = "\n".join(rows) if recent_repos else "No recent public projects to show."
+        project_lines.append(
+            f"- **[{md_text(name)}]({repo_url})** — {md_text(description)}<br>\n"
+            f"  <sub>{' · '.join(metadata)}</sub>"
+        )
+    recent_projects = "\n".join(project_lines) or "No recent public projects to show."
 
     # 3. Recent releases across all non-excluded public repos (including featured)
     releases = []
@@ -402,15 +408,15 @@ def build_readme(readme, config, projects, writing, now):
         for entry in selected_writing:
             writing_lines.append(
                 f'<li><a href="{html_attr(entry["url"])}">{html_text(entry["title"])}</a> '
-                f'<code>{html_text(entry["label"])}</code> — {format_date(entry["published_at"])}</li>'
+                f'<sub>· {html_text(entry["label"])} · {format_date(entry["published_at"])}</sub></li>'
             )
         writing_lines.append("</ul>")
         writing_html = "\n".join(writing_lines)
     else:
         writing_html = "<p>No recent posts yet.</p>"
 
-    updated = replace_section(readme, "featured_release", featured_link)
-    updated = replace_section(updated, "recent_projects", recent_table)
+    updated = replace_section(readme, "featured_release", featured)
+    updated = replace_section(updated, "recent_projects", recent_projects)
     updated = replace_section(updated, "recent_releases", releases_html)
     updated = replace_section(updated, "recent_writing", writing_html)
     # Validate updated_at markers even when there is no new activity.

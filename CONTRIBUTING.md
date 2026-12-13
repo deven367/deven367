@@ -1,15 +1,15 @@
 # Maintaining the profile
 
-The profile uses the Workbench layout, inspired by [Simon Willison's self-updating README](https://simonwillison.net/2020/Jul/10/self-updating-profile-readme/).
+The profile uses a single-column layout inspired by [Simon Willison's self-updating README](https://simonwillison.net/2020/Jul/10/self-updating-profile-readme/).
 
-Edit the introduction, featured project copy, selected links, and background directly in `README.md`. To feature a different project, also change `featured_project` in `profile.json`. Keep the HTML comment markers: the updater replaces only the content between them.
+Edit the introduction, links, **More projects**, **Master's research**, and **More about me** directly in `README.md`. Keep the HTML comment markers in place. The updater replaces only the content between them.
 
 `profile.json` controls the account, featured repository, section limits (`recent_limit`, `releases_limit`, `writing_limit`), excluded repositories and prefixes (`exclude`, `exclude_prefixes`), RSS/Atom feeds (`feeds`), and optional descriptions.
 
-- **On the workbench** shows the featured project and its latest stable release.
-- **Recent movement** shows recently pushed public repositories, automatically skipping the featured project, forks, archived repos, repos without push dates, and excluded names/prefixes. Valid homepage URLs appear as a `demo` link, and repositories with a stable release display their tag.
+- **Projects** highlights `featured_project` and its latest stable release. Set the project's description in `profile.json` under `descriptions` to override the GitHub description for either the featured or recently updated list.
+- **Recently updated** shows recently pushed public repositories, skipping the featured project, forks, archived repos, repos without push dates, and excluded names and prefixes. Each entry shows the update date and links to the demo and stable release when available.
 - **Recent releases** lists the latest stable releases across all non-excluded public repositories (including the featured project).
-- **Blog & TILs** merges and sorts entries from the configured RSS/Atom feeds (`blog.xml` and `til.xml` on `deven367.github.io`), skipping untitled entries.
+- **Writing** merges and sorts entries from the configured RSS/Atom feeds (`blog.xml` and `til.xml` on `deven367.github.io`), skipping untitled entries.
 
 ## Refresh locally
 

@@ -16,16 +16,20 @@
   ],
   "feeds": [
     {
-      "label": "blog",
+      "label": "Blog",
       "url": "https://deven367.github.io/blog.xml"
     },
     {
-      "label": "til",
+      "label": "TIL",
       "url": "https://deven367.github.io/til.xml"
     }
   ],
   "descriptions": {
-    "unhoard": "A calmer way to revisit saved bookmarks.",
+    "unhoard": "A daily reading deck for the bookmarks you meant to come back to. Get a weekend digest or search your saved links from a coding agent with the local MCP server.",
+    "github-streak": "Track GitHub contribution streaks from the terminal or Python.",
+    "watt-a-beat": "Turn GPU usage into music. Higher loads raise the pitch and speed up the drums.",
+    "borderless": "Compare the evidence in your profile across skilled migration and talent visa categories.",
+    "thesis": "My master's research on semantic dynamics and sentence encoders at the University of Cincinnati.",
     "article-to-kindle": "Convert live articles and archive.today snapshots into Kindle-ready EPUBs.",
     "splitter": "Shared expenses and simpler settlements.",
     "yt-video-annotator": "Annotate YouTube videos with Whisper.",
