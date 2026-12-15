@@ -15,12 +15,12 @@ I'm a PhD student at Indiana University Bloomington exploring machine learning, 
 ### Recently updated
 
 <!-- recent_projects starts -->
+- **[unblunder](https://github.com/deven367/unblunder)** — Find recurring tactical mistakes in your Chess.com or Lichess games with Stockfish<br>
+  <sub>[Demo](https://stilltrying.io/unblunder/) · [v0.2.1](https://github.com/deven367/unblunder/releases/tag/v0.2.1) · Updated Dec 15, 2026</sub>
 - **[github-streak](https://github.com/deven367/github-streak)** — Track GitHub contribution streaks from the terminal or Python.<br>
   <sub>[Demo](https://stilltrying.io/github-streak/) · [v0.2.0](https://github.com/deven367/github-streak/releases/tag/v0.2.0) · Updated Dec 12, 2026</sub>
 - **[watt-a-beat](https://github.com/deven367/watt-a-beat)** — Turn GPU usage into music. Higher loads raise the pitch and speed up the drums.<br>
   <sub>[Demo](http://stilltrying.io/watt-a-beat/) · [v0.5.1](https://github.com/deven367/watt-a-beat/releases/tag/v0.5.1) · Updated Dec 12, 2026</sub>
-- **[borderless](https://github.com/deven367/borderless)** — Compare the evidence in your profile across skilled migration and talent visa categories.<br>
-  <sub>[Demo](http://stilltrying.io/borderless/) · [v0.3.0](https://github.com/deven367/borderless/releases/tag/v0.3.0) · Updated Dec 12, 2026</sub>
 <!-- recent_projects ends -->
 
 <details>
@@ -39,11 +39,11 @@ I'm a PhD student at Indiana University Bloomington exploring machine learning, 
 
 <!-- recent_releases starts -->
 <ul>
+<li><a href="https://github.com/deven367/unblunder/releases/tag/v0.2.1">unblunder <strong>v0.2.1</strong></a> — Dec 15, 2026</li>
 <li><a href="https://github.com/deven367/watt-a-beat/releases/tag/v0.5.1">watt-a-beat <strong>v0.5.1</strong></a> — Dec 12, 2026</li>
 <li><a href="https://github.com/deven367/github-streak/releases/tag/v0.2.0">github-streak <strong>v0.2.0</strong></a> — Dec 12, 2026</li>
 <li><a href="https://github.com/deven367/unhoard/releases/tag/v0.2.2">unhoard <strong>v0.2.2</strong></a> — Dec 9, 2026</li>
 <li><a href="https://github.com/deven367/borderless/releases/tag/v0.3.0">borderless <strong>v0.3.0</strong></a> — Dec 4, 2026</li>
-<li><a href="https://github.com/deven367/article-to-kindle/releases/tag/v0.1.0">article-to-kindle <strong>v0.1.0</strong></a> — Aug 15, 2026</li>
 </ul>
 <!-- recent_releases ends -->
 
@@ -76,5 +76,5 @@ I started my PhD in fall 2023. I've worked at [Nixtla](https://www.nixtla.io/) a
 ---
 
 <!-- updated_at starts -->
-<sub>Updated Dec 13, 2026 · Auto-refreshed from GitHub and deven367.github.io. Dates in UTC.</sub>
+<sub>Updated Dec 15, 2026 · Auto-refreshed from GitHub and deven367.github.io. Dates in UTC.</sub>
 <!-- updated_at ends -->
