@@ -15,12 +15,12 @@ I'm a PhD student at Indiana University Bloomington exploring machine learning, 
 ### Recently updated
 
 <!-- recent_projects starts -->
+- **[splitter](https://github.com/deven367/splitter)** — Shared expenses and simpler settlements.<br>
+  <sub>[Demo](https://deven367.github.io/splitter/) · Updated Dec 20, 2026</sub>
 - **[yt-video-annotator](https://github.com/deven367/yt-video-annotator)** — Annotate YouTube videos with Whisper.<br>
   <sub>Updated Dec 18, 2026</sub>
 - **[github-streak](https://github.com/deven367/github-streak)** — Track GitHub contribution streaks from the terminal or Python.<br>
   <sub>[Demo](https://stilltrying.io/github-streak/) · [v0.2.1](https://github.com/deven367/github-streak/releases/tag/v0.2.1) · Updated Dec 16, 2026</sub>
-- **[unblunder](https://github.com/deven367/unblunder)** — Find recurring tactical mistakes in your Chess.com or Lichess games with Stockfish<br>
-  <sub>[Demo](https://stilltrying.io/unblunder/) · [v0.3.1](https://github.com/deven367/unblunder/releases/tag/v0.3.1) · Updated Dec 15, 2026</sub>
 <!-- recent_projects ends -->
 
 <details>
@@ -76,5 +76,5 @@ I started my PhD in fall 2023. I've worked at [Nixtla](https://www.nixtla.io/) a
 ---
 
 <!-- updated_at starts -->
-<sub>Updated Dec 19, 2026 · Auto-refreshed from GitHub and deven367.github.io. Dates in UTC.</sub>
+<sub>Updated Dec 20, 2026 · Auto-refreshed from GitHub and deven367.github.io. Dates in UTC.</sub>
 <!-- updated_at ends -->
