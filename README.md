@@ -7,7 +7,7 @@ I'm a PhD student at Indiana University Bloomington exploring machine learning, 
 ## Projects
 
 <!-- featured_release starts -->
-> **[unhoard](https://github.com/deven367/unhoard)** · [Latest release v0.2.2](https://github.com/deven367/unhoard/releases/tag/v0.2.2)
+> **[unhoard](https://github.com/deven367/unhoard)** · [Latest release v0.3.0](https://github.com/deven367/unhoard/releases/tag/v0.3.0)
 >
 > A daily reading deck for the bookmarks you meant to come back to. Get a weekend digest or search your saved links from a coding agent with the local MCP server.
 <!-- featured_release ends -->
@@ -39,10 +39,10 @@ I'm a PhD student at Indiana University Bloomington exploring machine learning, 
 
 <!-- recent_releases starts -->
 <ul>
+<li><a href="https://github.com/deven367/unhoard/releases/tag/v0.3.0">unhoard <strong>v0.3.0</strong></a> — Dec 22, 2026</li>
 <li><a href="https://github.com/deven367/github-streak/releases/tag/v0.2.1">github-streak <strong>v0.2.1</strong></a> — Dec 16, 2026</li>
 <li><a href="https://github.com/deven367/unblunder/releases/tag/v0.3.1">unblunder <strong>v0.3.1</strong></a> — Dec 15, 2026</li>
 <li><a href="https://github.com/deven367/watt-a-beat/releases/tag/v0.5.1">watt-a-beat <strong>v0.5.1</strong></a> — Dec 12, 2026</li>
-<li><a href="https://github.com/deven367/unhoard/releases/tag/v0.2.2">unhoard <strong>v0.2.2</strong></a> — Dec 9, 2026</li>
 <li><a href="https://github.com/deven367/borderless/releases/tag/v0.3.0">borderless <strong>v0.3.0</strong></a> — Dec 4, 2026</li>
 </ul>
 <!-- recent_releases ends -->
