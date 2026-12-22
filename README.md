@@ -15,10 +15,10 @@ I'm a PhD student at Indiana University Bloomington exploring machine learning, 
 ### Recently updated
 
 <!-- recent_projects starts -->
+- **[splitter](https://github.com/deven367/splitter)** — Shared expenses and simpler settlements.<br>
+  <sub>[Demo](https://stilltrying.io/splitter/) · Updated Dec 22, 2026</sub>
 - **[ats-resume-checker](https://github.com/deven367/ats-resume-checker)** — ATS Resume Checker<br>
   <sub>[Demo](http://stilltrying.io/ats-resume-checker/) · Updated Dec 22, 2026</sub>
-- **[splitter](https://github.com/deven367/splitter)** — Shared expenses and simpler settlements.<br>
-  <sub>[Demo](https://deven367.github.io/splitter/) · Updated Dec 20, 2026</sub>
 - **[yt-video-annotator](https://github.com/deven367/yt-video-annotator)** — Annotate YouTube videos with Whisper.<br>
   <sub>Updated Dec 18, 2026</sub>
 <!-- recent_projects ends -->
