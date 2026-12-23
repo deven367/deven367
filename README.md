@@ -15,12 +15,12 @@ I'm a PhD student at Indiana University Bloomington exploring machine learning, 
 ### Recently updated
 
 <!-- recent_projects starts -->
+- **[meetily](https://github.com/deven367/meetily)** — Privacy first, AI meeting assistant with 4x faster Parakeet/Whisper live transcription, speaker diarization, and Ollama summarization built on Rust. 100% local processing. no cloud required. Meetily (Meetly Ai - https://meetily.ai) is the #1 Self-hosted, Open-source Ai meeting note taker for macOS &amp; Windows. Understand How to write meeting minutes<br>
+  <sub>[Demo](https://meetily.ai) · Updated Dec 23, 2026</sub>
 - **[splitter](https://github.com/deven367/splitter)** — Shared expenses and simpler settlements.<br>
-  <sub>[Demo](https://stilltrying.io/splitter/) · Updated Dec 22, 2026</sub>
+  <sub>[Demo](https://stilltrying.io/splitter/) · Updated Dec 23, 2026</sub>
 - **[ats-resume-checker](https://github.com/deven367/ats-resume-checker)** — ATS Resume Checker<br>
   <sub>[Demo](http://stilltrying.io/ats-resume-checker/) · Updated Dec 22, 2026</sub>
-- **[yt-video-annotator](https://github.com/deven367/yt-video-annotator)** — Annotate YouTube videos with Whisper.<br>
-  <sub>Updated Dec 18, 2026</sub>
 <!-- recent_projects ends -->
 
 <details>
@@ -76,5 +76,5 @@ I started my PhD in fall 2023. I've worked at [Nixtla](https://www.nixtla.io/) a
 ---
 
 <!-- updated_at starts -->
-<sub>Updated Dec 22, 2026 · Auto-refreshed from GitHub and deven367.github.io. Dates in UTC.</sub>
+<sub>Updated Dec 23, 2026 · Auto-refreshed from GitHub and deven367.github.io. Dates in UTC.</sub>
 <!-- updated_at ends -->
