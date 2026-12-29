@@ -16,7 +16,7 @@ I'm a PhD student at Indiana University Bloomington exploring machine learning, 
 
 <!-- recent_projects starts -->
 - **[bayaz](https://github.com/deven367/bayaz)** — Bayāz (بیاض) — a local poetry and listening notebook for Urdu and Persian ghazals, qawwali, and Bhakti verse.<br>
-  <sub>[Demo](https://stilltrying.io/bayaz/) · [v0.1.0](https://github.com/deven367/bayaz/releases/tag/v0.1.0) · Updated Dec 28, 2026</sub>
+  <sub>[Demo](https://stilltrying.io/bayaz/) · [v0.1.1](https://github.com/deven367/bayaz/releases/tag/v0.1.1) · Updated Dec 29, 2026</sub>
 - **[yt-video-annotator](https://github.com/deven367/yt-video-annotator)** — Annotate YouTube videos with Whisper.<br>
   <sub>Updated Dec 25, 2026</sub>
 - **[meetily](https://github.com/deven367/meetily)** — Privacy first, AI meeting assistant with 4x faster Parakeet/Whisper live transcription, speaker diarization, and Ollama summarization built on Rust. 100% local processing. no cloud required. Meetily (Meetly Ai - https://meetily.ai) is the #1 Self-hosted, Open-source Ai meeting note taker for macOS &amp; Windows. Understand How to write meeting minutes<br>
@@ -39,7 +39,7 @@ I'm a PhD student at Indiana University Bloomington exploring machine learning, 
 
 <!-- recent_releases starts -->
 <ul>
-<li><a href="https://github.com/deven367/bayaz/releases/tag/v0.1.0">bayaz <strong>v0.1.0</strong></a> — Dec 28, 2026</li>
+<li><a href="https://github.com/deven367/bayaz/releases/tag/v0.1.1">bayaz <strong>v0.1.1</strong></a> — Dec 29, 2026</li>
 <li><a href="https://github.com/deven367/unhoard/releases/tag/v0.3.0">unhoard <strong>v0.3.0</strong></a> — Dec 22, 2026</li>
 <li><a href="https://github.com/deven367/github-streak/releases/tag/v0.2.1">github-streak <strong>v0.2.1</strong></a> — Dec 16, 2026</li>
 <li><a href="https://github.com/deven367/unblunder/releases/tag/v0.3.1">unblunder <strong>v0.3.1</strong></a> — Dec 15, 2026</li>
