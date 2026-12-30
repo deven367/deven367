@@ -15,12 +15,12 @@ I'm a PhD student at Indiana University Bloomington exploring machine learning, 
 ### Recently updated
 
 <!-- recent_projects starts -->
+- **[meetily](https://github.com/deven367/meetily)** — Privacy first, AI meeting assistant with 4x faster Parakeet/Whisper live transcription, speaker diarization, and Ollama summarization built on Rust. 100% local processing. no cloud required. Meetily (Meetly Ai - https://meetily.ai) is the #1 Self-hosted, Open-source Ai meeting note taker for macOS &amp; Windows. Understand How to write meeting minutes<br>
+  <sub>[Demo](https://meetily.ai) · Updated Dec 30, 2026</sub>
 - **[article-to-kindle](https://github.com/deven367/article-to-kindle)** — Convert live articles and archive.today snapshots into Kindle-ready EPUBs.<br>
   <sub>[Demo](http://stilltrying.io/article-to-kindle/) · [v0.1.0](https://github.com/deven367/article-to-kindle/releases/tag/v0.1.0) · Updated Dec 30, 2026</sub>
 - **[watt-a-beat](https://github.com/deven367/watt-a-beat)** — Turn GPU usage into music. Higher loads raise the pitch and speed up the drums.<br>
   <sub>[Demo](http://stilltrying.io/watt-a-beat/) · [v0.5.1](https://github.com/deven367/watt-a-beat/releases/tag/v0.5.1) · Updated Dec 29, 2026</sub>
-- **[unblunder](https://github.com/deven367/unblunder)** — Find recurring tactical mistakes in your Chess.com or Lichess games with Stockfish<br>
-  <sub>[Demo](https://stilltrying.io/unblunder/) · [v0.3.1](https://github.com/deven367/unblunder/releases/tag/v0.3.1) · Updated Dec 29, 2026</sub>
 <!-- recent_projects ends -->
 
 <details>
