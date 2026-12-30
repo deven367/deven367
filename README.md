@@ -15,12 +15,12 @@ I'm a PhD student at Indiana University Bloomington exploring machine learning, 
 ### Recently updated
 
 <!-- recent_projects starts -->
-- **[bayaz](https://github.com/deven367/bayaz)** — Bayāz (بیاض) — a local poetry and listening notebook for Urdu and Persian ghazals, qawwali, and Bhakti verse.<br>
-  <sub>[Demo](https://stilltrying.io/bayaz/) · [v0.1.1](https://github.com/deven367/bayaz/releases/tag/v0.1.1) · Updated Dec 29, 2026</sub>
-- **[yt-video-annotator](https://github.com/deven367/yt-video-annotator)** — Annotate YouTube videos with Whisper.<br>
-  <sub>Updated Dec 25, 2026</sub>
-- **[meetily](https://github.com/deven367/meetily)** — Privacy first, AI meeting assistant with 4x faster Parakeet/Whisper live transcription, speaker diarization, and Ollama summarization built on Rust. 100% local processing. no cloud required. Meetily (Meetly Ai - https://meetily.ai) is the #1 Self-hosted, Open-source Ai meeting note taker for macOS &amp; Windows. Understand How to write meeting minutes<br>
-  <sub>[Demo](https://meetily.ai) · Updated Dec 25, 2026</sub>
+- **[article-to-kindle](https://github.com/deven367/article-to-kindle)** — Convert live articles and archive.today snapshots into Kindle-ready EPUBs.<br>
+  <sub>[Demo](http://stilltrying.io/article-to-kindle/) · [v0.1.0](https://github.com/deven367/article-to-kindle/releases/tag/v0.1.0) · Updated Dec 30, 2026</sub>
+- **[watt-a-beat](https://github.com/deven367/watt-a-beat)** — Turn GPU usage into music. Higher loads raise the pitch and speed up the drums.<br>
+  <sub>[Demo](http://stilltrying.io/watt-a-beat/) · [v0.5.1](https://github.com/deven367/watt-a-beat/releases/tag/v0.5.1) · Updated Dec 29, 2026</sub>
+- **[unblunder](https://github.com/deven367/unblunder)** — Find recurring tactical mistakes in your Chess.com or Lichess games with Stockfish<br>
+  <sub>[Demo](https://stilltrying.io/unblunder/) · [v0.3.1](https://github.com/deven367/unblunder/releases/tag/v0.3.1) · Updated Dec 29, 2026</sub>
 <!-- recent_projects ends -->
 
 <details>
@@ -59,11 +59,11 @@ For my master's thesis at the **University of Cincinnati**, I studied semantic d
 
 <!-- recent_writing starts -->
 <ul>
-<li><a href="https://deven367.github.io/posts/autograder.html">Autograder</a> <sub>· Blog · Oct 1, 2025</sub></li>
-<li><a href="https://deven367.github.io/TIL/sqlite-locked-db.html">Locked SQLite DB</a> <sub>· TIL · Nov 1, 2024</sub></li>
-<li><a href="https://deven367.github.io/TIL/viewing-images-in-terminal.html">Viewing images in the terminal</a> <sub>· TIL · Oct 24, 2024</sub></li>
-<li><a href="https://deven367.github.io/posts/experience-with-distributed-training/">Experience with Distributed Training</a> <sub>· Blog · Apr 10, 2024</sub></li>
-<li><a href="https://deven367.github.io/TIL/nohup.html">nohup and &amp;</a> <sub>· TIL · Mar 20, 2024</sub></li>
+<li><a href="https://stilltrying.io/posts/autograder.html">Autograder</a> <sub>· Blog · Oct 1, 2025</sub></li>
+<li><a href="https://stilltrying.io/TIL/sqlite-locked-db.html">Locked SQLite DB</a> <sub>· TIL · Nov 1, 2024</sub></li>
+<li><a href="https://stilltrying.io/TIL/viewing-images-in-terminal.html">Viewing images in the terminal</a> <sub>· TIL · Oct 24, 2024</sub></li>
+<li><a href="https://stilltrying.io/posts/experience-with-distributed-training/">Experience with Distributed Training</a> <sub>· Blog · Apr 10, 2024</sub></li>
+<li><a href="https://stilltrying.io/TIL/nohup.html">nohup and &amp;</a> <sub>· TIL · Mar 20, 2024</sub></li>
 </ul>
 <!-- recent_writing ends -->
 
@@ -76,5 +76,5 @@ I started my PhD in fall 2023. I've worked at [Nixtla](https://www.nixtla.io/) a
 ---
 
 <!-- updated_at starts -->
-<sub>Updated Dec 29, 2026 · Auto-refreshed from GitHub and deven367.github.io. Dates in UTC.</sub>
+<sub>Updated Dec 30, 2026 · Auto-refreshed from GitHub and deven367.github.io. Dates in UTC.</sub>
 <!-- updated_at ends -->
