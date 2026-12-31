@@ -16,7 +16,7 @@ I'm a PhD student at Indiana University Bloomington exploring machine learning, 
 
 <!-- recent_projects starts -->
 - **[meetily](https://github.com/deven367/meetily)** — Privacy first, AI meeting assistant with 4x faster Parakeet/Whisper live transcription, speaker diarization, and Ollama summarization built on Rust. 100% local processing. no cloud required. Meetily (Meetly Ai - https://meetily.ai) is the #1 Self-hosted, Open-source Ai meeting note taker for macOS &amp; Windows. Understand How to write meeting minutes<br>
-  <sub>[Demo](https://meetily.ai) · Updated Dec 30, 2026</sub>
+  <sub>[Demo](https://meetily.ai) · Updated Dec 31, 2026</sub>
 - **[article-to-kindle](https://github.com/deven367/article-to-kindle)** — Convert live articles and archive.today snapshots into Kindle-ready EPUBs.<br>
   <sub>[Demo](http://stilltrying.io/article-to-kindle/) · [v0.1.0](https://github.com/deven367/article-to-kindle/releases/tag/v0.1.0) · Updated Dec 30, 2026</sub>
 - **[watt-a-beat](https://github.com/deven367/watt-a-beat)** — Turn GPU usage into music. Higher loads raise the pitch and speed up the drums.<br>
@@ -76,5 +76,5 @@ I started my PhD in fall 2023. I've worked at [Nixtla](https://www.nixtla.io/) a
 ---
 
 <!-- updated_at starts -->
-<sub>Updated Dec 30, 2026 · Auto-refreshed from GitHub and deven367.github.io. Dates in UTC.</sub>
+<sub>Updated Dec 31, 2026 · Auto-refreshed from GitHub and deven367.github.io. Dates in UTC.</sub>
 <!-- updated_at ends -->
